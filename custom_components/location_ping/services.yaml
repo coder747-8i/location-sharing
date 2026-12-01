@@ -1,0 +1,13 @@
+locate:
+  fields:
+    device:
+      example: "Mom"
+      selector:
+        text:
+    wait_seconds:
+      example: 30
+      selector:
+        number:
+          min: 0
+          max: 120
+          unit_of_measurement: s

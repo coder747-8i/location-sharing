@@ -1,0 +1,22 @@
+{
+  "domain": "location_ping",
+  "name": "Location Sharing",
+  "after_dependencies": [
+    "mobile_app",
+    "notify"
+  ],
+  "codeowners": [
+    "@coder747-8i"
+  ],
+  "dependencies": [
+    "zone",
+    "http",
+    "frontend"
+  ],
+  "documentation": "https://github.com/coder747-8i/location-sharing",
+  "integration_type": "service",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/coder747-8i/location-sharing/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

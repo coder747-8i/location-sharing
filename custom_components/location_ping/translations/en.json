@@ -1,0 +1,12 @@
+{
+  "services": {
+    "locate": {
+      "name": "Locate",
+      "description": "Find someone: ping their phone once for a fresh location (unless it reported in the last minute) and return where they are, how long ago that was, and whether they're moving. Without a response, it pings and returns right away.",
+      "fields": {
+        "device": {"name": "Who", "description": "A configured name, or leave empty for everyone."},
+        "wait_seconds": {"name": "Wait", "description": "How long to wait for the phone to answer (default 30 s)."}
+      }
+    }
+  }
+}
